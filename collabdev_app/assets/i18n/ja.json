@@ -1,0 +1,149 @@
+{
+  "language": {
+    "selected_message": "選択された言語: {language}",
+    "selection": {
+      "title": "言語を選択"
+    },
+    "name": {
+      "en": "英語",
+      "ja": "日本語",
+      "ko": "韓国語",
+      "th": "タイ語",
+      "zh": "中国語"
+    }
+  },
+  "button": {
+    "change_language": "言語を変更",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "send": "送信",
+    "ok": "わかりました",
+    "listen": "再生",
+    "view_details": "詳細を見る",
+    "close": "閉じる",
+    "original": "元の"
+  },
+  "plural": {
+    "demo": {
+      "zero": "プラスボタンを押してください",
+      "one": "ボタンを1回押しました",
+      "other": "ボタンを{n}回押しました"
+    }
+  },
+  "nav": {
+    "music": "音楽",
+    "redeem": "交換",
+    "profile": "プロフィール",
+    "translate": "言語",
+    "home": "ホーム"
+  },
+  "sea": {
+    "happy": "幸せ",
+    "sad": "悲しい",
+    "angry": "不安"
+  },
+  "message": {
+    "write": "メッセージを書く",
+    "reply": "返信を書く",
+    "bottle": "ボトルメール",
+    "share": "思いを共有しましょう...",
+    "write_reply": "返信を書いてください...",
+    "throw": "ボトルを投げる",
+    "receive": "ボトルを受け取る",
+    "translate": "翻訳",
+    "reply_action": "返信",
+    "throw_back": "戻す",
+    "success": "メッセージを投げました！",
+    "successTitle": "メッセージを送信しました",
+    "successReplyTitle": "返信を送信しました",
+    "successReply": "返信を送信しました！",
+    "original": "元のメッセージ",
+    "translated": "翻訳されたメッセージ",
+    "throw_back_success_title": "メッセージを戻しました",
+    "throw_back_success_message": "メッセージを戻しました！",
+    "sent_messages": "送信済みメッセージ",
+    "replied_messages": "返信済みメッセージ",
+    "original_message": "元のメッセージ",
+    "replies": "返信",
+    "no_replies": "返信はまだありません。",
+    "no_message": "メッセージなし",
+    "reply_details": "返信の詳細",
+    "your_reply": "あなたの返信",
+    "no_reply": "返信なし",
+    "details": "メッセージの詳細"
+  },
+  "success": {
+    "title": "成功"
+  },
+  "error": {
+    "empty_message": "メッセージを入力してください",
+    "empty_reply": "返信を入力してください",
+    "contains_link": "リンクは含められません",
+    "send_failed": "送信エラー: {error}",
+    "reply_failed": "返信エラー: {error}",
+    "translate_failed": "翻訳エラー: {error}",
+    "throw_back_failed": "メッセージを戻すのに失敗しました: {error}",
+    "title": "エラー",
+    "no_messages": "ボトルがありません",
+    "redeem_failed": "引き換えに失敗しました。もう一度お試しください。",
+    "selection_failed": "選択に失敗しました。もう一度お試しください。",
+    "original_message_not_found": "元のメッセージが見つかりませんでした。",
+    "same_language": "メッセージの言語はアプリケーションの言語と同じです。"
+  },
+  "music": {
+    "no_song": "曲が選択されていません",
+    "now_playing": "再生中",
+    "HAPPY": "幸せ",
+    "SAD": "悲しい",
+    "ANGRY": "不安",
+    "choose_playlist": "プレイリストを選択",
+    "recommendation_title": "おすすめの音楽"
+  },
+  "profile": {
+    "mood": "現在の気分",
+    "coins": "コイン",
+    "loading": "読み込み中...",
+    "image_upload_success": "画像が正常にアップロードされました！",
+    "no_messages": "利用可能なメッセージはありません。"
+  },
+  "notifications": {
+    "title": "通知",
+    "empty": "通知はありません。",
+    "original_message": "元のメッセージ",
+    "translated_message": "翻訳されたメッセージ",
+    "reply_message": "返信メッセージ",
+    "details": "通知の詳細",
+    "new_reply": "新しい返信",
+    "new_workshop": "新しいワークショップ"
+  },
+  "reward": {
+    "title": "報酬",
+    "bottles": "ボトル",
+    "workshops": "ワークショップ",
+    "bottle_redeemed": "{bottle}を正常に引き換えました。",
+    "workshop_redeemed": "{workshop}を正常に引き換えました。",
+    "bottle_selected": "ボトルが正常に選択されました。",
+    "your_bottles": "あなたのボトル",
+    "available_bottles": "利用可能なボトル",
+    "your_workshops": "あなたのワークショップ",
+    "available_workshops": "利用可能なワークショップ",
+    "coins": "コイン",
+    "redeem": "引き換え",
+    "redeemed": "引き換え済み",
+    "selected": "選択済み",
+    "select": "選択",
+    "view_details": "詳細を見る",
+    "confirm_redeem_title": "引き換えを確認",
+    "confirm_redeem_message": "{item}を引き換えますか？"
+  },
+  "workshop": {
+    "details": "ワークショップの詳細",
+    "name": "名前",
+    "date": "日付",
+    "location": "場所",
+    "description": "説明",
+    "description1": "Facebook、Instagram、LinkedInなどのソーシャルメディアプラットフォームでのマーケティングの効果的な戦略を学びます。",
+    "description2": "陶芸の技術を体験し、手作りの陶器を一から作る方法を学びます。",
+    "description3": "プロのアーティストによる楽しくインタラクティブな絵画セッションで創造力を解き放ちます。"
+  }
+}

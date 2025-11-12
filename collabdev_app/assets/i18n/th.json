@@ -1,0 +1,149 @@
+{
+  "language": {
+    "selected_message": "ภาษาที่เลือก: {language}",
+    "selection": {
+      "title": "เลือกภาษา"
+    },
+    "name": {
+      "en": "อังกฤษ",
+      "ja": "ญี่ปุ่น",
+      "ko": "เกาหลี",
+      "th": "ไทย",
+      "zh": "จีน"
+    }
+  },
+  "button": {
+    "change_language": "เปลี่ยนภาษา",
+    "confirm": "ยืนยัน",
+    "cancel": "ยกเลิก",
+    "send": "ส่ง",
+    "ok": "ตกลง",
+    "listen": "เล่น",
+    "view_details": "ดูรายละเอียด",
+    "close": "ปิด",
+    "original": "ต้นฉบับ"
+  },
+  "plural": {
+    "demo": {
+      "zero": "กรุณากดปุ่มบวก",
+      "one": "คุณได้กดปุ่ม 1 ครั้ง",
+      "other": "คุณได้กดปุ่ม {n} ครั้ง"
+    }
+  },
+  "nav": {
+    "music": "เพลง",
+    "redeem": "แลก",
+    "profile": "โปรไฟล์",
+    "translate": "ภาษา",
+    "home": "หน้าแรก"
+  },
+  "sea": {
+    "happy": "มีความสุข",
+    "sad": "เศร้า",
+    "angry": "วิตกกังวล"
+  },
+  "message": {
+    "write": "เขียนข้อความ",
+    "reply": "เขียนตอบกลับ",
+    "bottle": "ข้อความในขวด",
+    "share": "แบ่งปันความคิดของคุณ...",
+    "write_reply": "เขียนการตอบกลับ...",
+    "throw": "โยนขวด",
+    "receive": "รับขวด",
+    "translate": "แปล",
+    "reply_action": "ตอบกลับ",
+    "throw_back": "โยนกลับ",
+    "success": "ส่งข้อความในขวดสำเร็จ!",
+    "successTitle": "ส่งข้อความ",
+    "successReplyTitle": "ส่งการตอบกลับ",
+    "successReply": "ส่งการตอบกลับสำเร็จ!",
+    "original": "ข้อความต้นฉบับ",
+    "translated": "ข้อความแปล",
+    "throw_back_success_title": "โยนข้อความกลับสำเร็จ",
+    "throw_back_success_message": "โยนข้อความกลับสำเร็จ!",
+    "sent_messages": "ข้อความที่ส่ง",
+    "replied_messages": "ข้อความที่ตอบกลับ",
+    "original_message": "ข้อความต้นฉบับ",
+    "replies": "การตอบกลับ",
+    "no_replies": "ยังไม่มีการตอบกลับ",
+    "no_message": "ไม่มีข้อความ",
+    "reply_details": "รายละเอียดการตอบกลับ",
+    "your_reply": "การตอบกลับของคุณ",
+    "no_reply": "ไม่มีการตอบกลับ",
+    "details": "รายละเอียดข้อความ"
+  },
+  "success": {
+    "title": "สำเร็จ"
+  },
+  "error": {
+    "empty_message": "กรุณาใส่ข้อความ",
+    "empty_reply": "กรุณาใส่การตอบกลับ",
+    "contains_link": "ไม่สามารถใส่ลิงก์ได้",
+    "send_failed": "ข้อผิดพลาดในการส่ง: {error}",
+    "reply_failed": "ข้อผิดพลาดในการตอบกลับ: {error}",
+    "translate_failed": "ข้อผิดพลาดในการแปล: {error}",
+    "throw_back_failed": "ข้อผิดพลาดในการโยนกลับ: {error}",
+    "title": "ข้อผิดพลาด",
+    "no_messages": "ไม่มีขวดที่ใช้ได้",
+    "redeem_failed": "การแลกล้มเหลว กรุณาลองใหม่อีกครั้ง",
+    "selection_failed": "การเลือกไม่สำเร็จ กรุณาลองใหม่อีกครั้ง",
+    "original_message_not_found": "ไม่พบข้อความต้นฉบับ",
+    "same_language": "ภาษาของข้อความเหมือนกับภาษาของแอปพลิเคชัน"
+  },
+  "music": {
+    "no_song": "ไม่ได้เลือกเพลง",
+    "now_playing": "กำลังเล่น",
+    "choose_playlist": "เลือกเพลย์ลิสต์",
+    "HAPPY": "มีความสุข",
+    "SAD": "เศร้า",
+    "ANGRY": "วิตกกังวล",
+    "recommendation_title": "เพลงแนะนำ"
+  },
+  "profile": {
+    "mood": "อารมณ์ปัจจุบัน",
+    "coins": "เหรียญ",
+    "loading": "กำลังโหลด...",
+    "image_upload_success": "อัปโหลดรูปภาพสำเร็จ!",
+    "no_messages": "ไม่มีข้อความที่ใช้ได้"
+  },
+  "notifications": {
+    "title": "การแจ้งเตือน",
+    "empty": "ไม่มีการแจ้งเตือน",
+    "original_message": "ข้อความต้นฉบับ",
+    "translated_message": "ข้อความแปล",
+    "reply_message": "ข้อความตอบกลับ",
+    "details": "รายละเอียดการแจ้งเตือน",
+    "new_reply": "ข้อความตอบกลับใหม่",
+    "new_workshop": "เวิร์กช็อปใหม่"
+  },
+  "reward": {
+    "title": "รางวัล",
+    "bottles": "ขวด",
+    "workshops": "เวิร์กช็อป",
+    "bottle_redeemed": "คุณได้แลก {bottle} สำเร็จแล้ว",
+    "workshop_redeemed": "คุณได้แลก {workshop} สำเร็จแล้ว",
+    "bottle_selected": "เลือกขวดสำเร็จแล้ว",
+    "your_bottles": "ขวดของคุณ",
+    "available_bottles": "ขวดที่มีอยู่",
+    "your_workshops": "เวิร์กช็อปของคุณ",
+    "available_workshops": "เวิร์กช็อปที่มีอยู่",
+    "coins": "เหรียญ",
+    "redeem": "แลก",
+    "redeemed": "แลกแล้ว",
+    "selected": "เลือกแล้ว",
+    "select": "เลือก",
+    "view_details": "ดูรายละเอียด",
+    "confirm_redeem_title": "ยืนยันการแลก",
+    "confirm_redeem_message": "คุณแน่ใจหรือไม่ว่าต้องการแลก {item}?"
+  },
+  "workshop": {
+    "details": "รายละเอียดการประชุมเชิงปฏิบัติการ",
+    "name": "ชื่อ",
+    "date": "วันที่",
+    "location": "สถานที่",
+    "description": "คำอธิบาย",
+    "description1": "เรียนรู้กลยุทธ์ที่มีประสิทธิภาพสำหรับการตลาดบนแพลตฟอร์มโซเชียลมีเดีย เช่น Facebook, Instagram และ LinkedIn",
+    "description2": "สัมผัสศิลปะการปั้นดินเผาและเรียนรู้การสร้างชิ้นงานเซรามิกด้วยมือจากศูนย์",
+    "description3": "ปลดปล่อยความคิดสร้างสรรค์ของคุณด้วยเซสชั่นการวาดภาพที่สนุกสนานและโต้ตอบได้ซึ่งนำโดยศิลปินมืออาชีพ"
+  }
+}

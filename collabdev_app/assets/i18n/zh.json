@@ -1,0 +1,143 @@
+{
+  "language": {
+    "selected_message": "当前选择的语言: {language}",
+    "selection": {
+      "title": "选择语言"
+    },
+    "name": {
+      "en": "英文",
+      "ja": "日文",
+      "ko": "韩文",
+      "th": "泰文",
+      "zh": "中文"
+    }
+  },
+  "button": {
+    "change_language": "更改语言",
+    "cancel": "取消",
+    "confirm": "确认",
+    "send": "发送",
+    "ok": "确定",
+    "listen": "播放",
+    "view_details": "查看详情",
+    "close": "关闭",
+    "original": "原始"
+  },
+  "nav": {
+    "music": "音乐",
+    "redeem": "兑换",
+    "profile": "个人资料",
+    "translate": "语言",
+    "home": "首页"
+  },
+  "sea": {
+    "happy": "快乐",
+    "sad": "悲伤",
+    "angry": "生气"
+  },
+  "message": {
+    "write": "写消息",
+    "reply": "写回复",
+    "bottle": "漂流瓶",
+    "share": "分享你的想法...",
+    "write_reply": "写下你的回复...",
+    "throw": "扔瓶子",
+    "receive": "捡瓶子",
+    "translate": "翻译",
+    "reply_action": "回复",
+    "throw_back": "扔回去",
+    "success": "消息已成功扔出！",
+    "successTitle": "消息已发送",
+    "successReplyTitle": "回复已发送",
+    "successReply": "回复已成功发送！",
+    "original": "原始消息",
+    "translated": "翻译消息",
+    "throw_back_success_title": "消息已扔回",
+    "throw_back_success_message": "消息已成功扔回！",
+    "sent_messages": "已发送消息",
+    "replied_messages": "已回复消息",
+    "original_message": "原始消息",
+    "replies": "回复",
+    "no_replies": "尚无回复。",
+    "no_message": "无消息",
+    "reply_details": "回复详情",
+    "your_reply": "您的回复",
+    "no_reply": "无回复",
+    "details": "消息详情"
+  },
+  "success": {
+    "title": "成功"
+  },
+  "error": {
+    "empty_message": "请输入消息",
+    "empty_reply": "请输入回复",
+    "contains_link": "消息不能包含链接",
+    "send_failed": "发送错误：{error}",
+    "reply_failed": "回复错误：{error}",
+    "translate_failed": "翻译错误：{error}",
+    "throw_back_failed": "扔回消息失败：{error}",
+    "title": "错误",
+    "no_messages": "没有可捡的瓶子",
+    "redeem_failed": "兑换失败。请再试一次。",
+    "selection_failed": "选择失败。请再试一次。",
+    "original_message_not_found": "找不到原始消息。",
+    "same_language": "当前语言和应用程序语言相同"
+  },
+  "music": {
+    "no_song": "未选择歌曲",
+    "now_playing": "正在播放",
+    "choose_playlist": "选择播放列表",
+    "HAPPY": "快乐",
+    "SAD": "悲伤",
+    "ANGRY": "生气·",
+    "recommendation_title": "推荐音乐"
+  },
+  "profile": {
+    "mood": "当前心情",
+    "coins": "金币",
+    "loading": "加载中...",
+    "image_upload_success": "图片上传成功！",
+    "no_messages": "没有可用的消息。"
+  },
+  "notifications": {
+    "title": "通知",
+    "empty": "没有通知。",
+    "original_message": "原始消息",
+    "translated_message": "翻译消息",
+    "reply_message": "回复消息",
+    "details": "通知详情",
+    "new_reply": "新回复",
+    "new_workshop": "新工作坊"
+  },
+  "reward": {
+    "title": "奖励",
+    "bottles": "瓶子",
+    "workshops": "工作坊",
+    "bottle_redeemed": "您已成功兑换 {bottle}。",
+    "workshop_redeemed": "您已成功兑换 {workshop}。",
+    "bottle_selected": "瓶子选择成功。",
+    "your_bottles": "您的瓶子",
+    "available_bottles": "其他瓶子",
+    "your_workshops": "您的工作坊入门票",
+    "available_workshops": "其他工作坊",
+    "coins": "硬币",
+    "redeem": "兑换",
+    "redeemed": "已兑换",
+    "selected": "已选择",
+    "select": "选择",
+    "view_details": "查看详情",
+    "confirm_redeem_title": "确认兑换",
+    "confirm_redeem_message": "您确定要兑换 {item} 吗？"
+  },
+  "workshop": {
+    "details": "研讨会详情",
+    "name": "名称",
+    "date": "日期",
+    "location": "地点",
+    "description": "描述",
+    "rewardPage": "奖励页面",
+    "description1": "学习在社交媒体平台(包括Facebook、Instagram和LinkedIn)上进行营销的有效策略。",
+    "description2": "体验陶艺的艺术，从头开始学习制作手工陶瓷作品。",
+    "description3": "在专业艺术家的指导下，通过有趣且互动的绘画课程释放您的创造力。"
+  }
+}

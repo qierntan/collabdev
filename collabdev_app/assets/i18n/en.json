@@ -1,0 +1,144 @@
+{
+  "language": {
+    "selected_message": "Selected language: {language}",
+    "selection": {
+      "title": "Select Language"
+    },
+    "name": {
+      "en": "English",
+      "ja": "Japanese",
+      "ko": "Korean",
+      "th": "Thai",
+      "zh": "Chinese"
+    }
+  },
+  "button": {
+    "change_language": "Change Language",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "send": "Send",
+    "ok": "OK",
+    "listen": "Play",
+    "view_details": "View Details",
+    "close": "Close",
+    "original": "Original"
+  },
+  "nav": {
+    "music": "Music",
+    "redeem": "Redeem",
+    "profile": "Profile",
+    "translate": "Language",
+    "home": "Home"
+  },
+  "sea": {
+    "happy": "Happy",
+    "sad": "Sad",
+    "angry": "Angry"
+  },
+  "message": {
+    "write": "Write Message",
+    "reply": "Reply to Message",
+    "bottle": "Message in a Bottle",
+    "share": "Share your thoughts...",
+    "write_reply": "Write your reply...",
+    "throw": "Throw Bottle",
+    "receive": "Receive Bottle",
+    "translate": "Translate",
+    "reply_action": "Reply",
+    "throw_back": "Throw Back",
+    "success": "Message in a bottle thrown successfully!",
+    "successTitle": "Message Sent",
+    "successReplyTitle": "Reply Sent",
+    "successReply": "Reply sent successfully!",
+    "original": "Original Message",
+    "translated": "Translated Message",
+    "throw_back_success_title": "Message Thrown Back",
+    "throw_back_success_message": "Message thrown back successfully!",
+    "sent_messages": "Sent Messages",
+    "replied_messages": "Replied Messages",
+    "original_message": "Original Message",
+    "replies": "Replies",
+    "no_replies": "No replies yet.",
+    "no_message": "No message",
+    "reply_details": "Reply Details",
+    "your_reply": "Your Reply",
+    "no_reply": "No reply",
+    "details": "Message Details"
+  },
+  "success": {
+    "title": "Success"
+  },
+  "error": {
+    "empty_message": "Please enter a message",
+    "empty_reply": "Please enter a reply",
+    "contains_link": "Messages cannot contain links",
+    "send_failed": "Error sending message: {error}",
+    "reply_failed": "Error sending reply: {error}",
+    "translate_failed": "Translation failed: {error}",
+    "throw_back_failed": "Error throwing back message: {error}",
+    "title": "Error",
+    "no_messages": "No bottle available",
+    "no_reply": "No reply available",
+    "redeem_failed": "Failed to redeem. Please try again.",
+    "selection_failed": "Failed to select. Please try again.",
+    "original_message_not_found": "The original message could not be found.",
+    "same_language": "Message language is already the same as the application language."
+  },
+  "music": {
+    "no_song": "No song selected",
+    "now_playing": "NOW PLAYING",
+    "choose_playlist": "Choose Playlist",
+    "HAPPY": "HAPPY",
+    "SAD": "SAD",
+    "ANGRY": "ANGRY",
+    "recommendation_title": "Recommended Music"
+  },
+  "profile": {
+    "mood": "Mood",
+    "coins": "Coins",
+    "loading": "Loading...",
+    "image_upload_success": "Image uploaded successfully!",
+    "no_messages": "No messages available."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "empty": "No notifications available.",
+    "original_message": "Original Message",
+    "translated_message": "Translated Message",
+    "reply_message": "Reply Message",
+    "details": "Notification Details",
+    "new_reply": "New Reply",
+    "new_workshop": "New Workshop"
+  },
+  "reward": {
+    "title": "Rewards",
+    "bottles": "Bottles",
+    "workshops": "Workshops",
+    "bottle_redeemed": "You have successfully redeemed {bottle}.",
+    "workshop_redeemed": "You have successfully redeemed {workshop}.",
+    "bottle_selected": "Bottle selected successfully.",
+    "your_bottles": "Your Bottles",
+    "available_bottles": "Others Bottles",
+    "your_workshops": "Your Workshops Tickets",
+    "available_workshops": "Others Workshops",
+    "coins": "coins",
+    "redeem": "Redeem",
+    "redeemed": "Redeemed",
+    "selected": "Selected",
+    "select": "Select",
+    "view_details": "View Details",
+    "confirm_redeem_message": "Are you sure you want to redeem {item}?",
+    "confirm_redeem_title": "Confirm Redeem"
+  },
+  "workshop": {
+    "details": "Workshop Details",
+    "name": "Name",
+    "date": "Date",
+    "location": "Location",
+    "description": "Description",
+    "description1": 
+    "Learn effective strategies for marketing on social media platforms, including Facebook, Instagram, and LinkedIn.",
+    "description2": "Experience the art of pottery and learn to create handmade ceramic pieces from scratch.",
+    "description3": "Unleash your creativity with a fun and interactive painting session guided by professional artists."
+  }
+}

@@ -1,0 +1,144 @@
+{
+    "language": {
+      "selected_message": "Bahasa dipilih: {language}",
+      "selection": {
+        "title": "Pilih Bahasa"
+      },
+      "name": {
+        "en": "Inggeris",
+        "ja": "Jepun",
+        "ko": "Korea",
+        "th": "Thai",
+        "zh": "Cina"
+      }
+    },
+    "button": {
+      "change_language": "Tukar Bahasa",
+      "cancel": "Batal",
+      "confirm": "Sahkan",
+      "send": "Hantar",
+      "ok": "OK",
+      "listen": "Mainkan",
+      "view_details": "Lihat Butiran",
+      "close": "Tutup",
+      "original": "Asal"
+    },
+    "nav": {
+      "music": "Muzik",
+      "redeem": "Tebus",
+      "profile": "Profil",
+      "translate": "Bahasa",
+      "home": "Laman Utama"
+    },
+    "sea": {
+      "happy": "Gembira",
+      "sad": "Sedih",
+      "angry": "Marah"
+    },
+    "message": {
+      "write": "Tulis Mesej",
+      "reply": "Balas Mesej",
+      "bottle": "Mesej dalam Botol",
+      "share": "Kongsi fikiran anda...",
+      "write_reply": "Tulis balasan anda...",
+      "throw": "Lempar Botol",
+      "receive": "Terima Botol",
+      "translate": "Terjemah",
+      "reply_action": "Balas",
+      "throw_back": "Lempar Semula",
+      "success": "Mesej dalam botol berjaya dilempar!",
+      "successTitle": "Mesej Dihantar",
+      "successReplyTitle": "Balasan Dihantar",
+      "successReply": "Balasan berjaya dihantar!",
+      "original": "Mesej Asal",
+      "translated": "Mesej Diterjemah",
+      "throw_back_success_title": "Botol Dilempar Semula",
+      "throw_back_success_message": "Botol berjaya dilempar semula!",
+      "sent_messages": "Mesej Dihantar",
+      "replied_messages": "Mesej Dibalas",
+      "original_message": "Mesej Asal",
+      "replies": "Balasan",
+      "no_replies": "Tiada balasan lagi.",
+      "no_message": "Tiada mesej",
+      "reply_details": "Butiran Balasan",
+      "your_reply": "Balasan Anda",
+      "no_reply": "Tiada balasan",
+      "details": "Butiran Mesej"
+    },
+    "success": {
+      "title": "Berjaya"
+    },
+    "error": {
+      "empty_message": "Sila masukkan mesej",
+      "empty_reply": "Sila masukkan balasan",
+      "contains_link": "Mesej tidak boleh mengandungi pautan",
+      "send_failed": "Ralat menghantar mesej: {error}",
+      "reply_failed": "Ralat menghantar balasan: {error}",
+      "translate_failed": "Terjemahan gagal: {error}",
+      "throw_back_failed": "Ralat melempar semula mesej: {error}",
+      "title": "Ralat",
+      "no_messages": "Tiada botol tersedia",
+      "no_reply": "Tiada balasan tersedia",
+      "redeem_failed": "Penebusan gagal. Sila cuba lagi.",
+      "selection_failed": "Pemilihan gagal. Sila cuba lagi.",
+      "original_message_not_found": "Mesej asal tidak dapat dijumpai.",
+      "same_language": "Bahasa mesej telah sama dengan aplikasi."
+    },
+    "music": {
+      "no_song": "Tiada lagu dipilih",
+      "now_playing": "SEDANG DIMAINKAN",
+      "choose_playlist": "Pilih Senarai Main",
+      "HAPPY": "GEMBIRA",
+      "SAD": "SEDIH",
+      "ANGRY": "MARAH",
+      "recommendation_title": "Muzik Disyorkan"
+    },
+    "profile": {
+      "mood": "Mood",
+      "coins": "Syiling",
+      "loading": "Memuatkan...",
+      "image_upload_success": "Imej berjaya dimuat naik!",
+      "no_messages": "Tiada mesej tersedia."
+    },
+    "notifications": {
+      "title": "Notifikasi",
+      "empty": "Tiada notifikasi tersedia.",
+      "original_message": "Mesej Asal",
+      "translated_message": "Mesej Diterjemah",
+      "reply_message": "Mesej Balasan",
+      "details": "Butiran Notifikasi",
+      "new_reply": "Balasan Baharu",
+      "new_workshop": "Bengkel Baharu"
+    },
+    "reward": {
+      "title": "Ganjaran",
+      "bottles": "Botol",
+      "workshops": "Bengkel",
+      "bottle_redeemed": "Anda telah berjaya menebus {bottle}.",
+      "workshop_redeemed": "Anda telah berjaya menebus {workshop}.",
+      "bottle_selected": "Botol berjaya dipilih.",
+      "your_bottles": "Botol Anda",
+      "available_bottles": "Botol Lain",
+      "your_workshops": "Tiket Bengkel Anda",
+      "available_workshops": "Bengkel Lain",
+      "coins": "syiling",
+      "redeem": "Tebus",
+      "redeemed": "Telah Ditebus",
+      "selected": "Dipilih",
+      "select": "Pilih",
+      "view_details": "Lihat Butiran",
+      "confirm_redeem_message": "Adakah anda pasti mahu menebus {item}?",
+      "confirm_redeem_title": "Sahkan Penebusan"
+    },
+    "workshop": {
+      "details": "Butiran Bengkel",
+      "name": "Nama",
+      "date": "Tarikh",
+      "location": "Lokasi",
+      "description": "Penerangan",
+      "description1": "Pelajari strategi berkesan untuk pemasaran di platform media sosial, termasuk Facebook, Instagram dan LinkedIn.",
+      "description2": "Rasai seni tembikar dan pelajari cara mencipta hasil seramik buatan tangan dari awal.",
+      "description3": "Lepaskan kreativiti anda dalam sesi melukis yang menyeronokkan dan interaktif bersama artis profesional."
+    }
+  }
+  
